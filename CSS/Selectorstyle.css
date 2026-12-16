@@ -1,0 +1,116 @@
+/* Universal Selector */
+* {
+    font-family: 'Courier New', Courier, monospace;    
+}
+
+
+/* Element selector */
+h1,
+h3{
+   color: #b92b27;   
+}
+
+
+ /* ID Selector */
+#login{
+    background-color: white;   
+}
+
+
+ /* ID Selector */
+#signup{
+    background-color: #b92b27;  
+    color: white;
+}
+
+.upvote{
+    background-color: green;
+    color:aliceblue;
+}
+
+/* descendant selector */
+.post a{
+    color: purple;
+    background-color: yellow;
+}
+
+nav ul li a{
+    color:hotpink;
+}
+
+/* Adjacent sibling combinator */
+p + h3{
+    text-decoration: underline;
+}
+
+.upvote + button{
+    background-color: cornflowerblue;
+    color:darkblue;
+}
+
+/* child combinator */
+div > input {
+    background-color: lightgrey;
+}
+
+/* Attribute selector */
+input[type="text"]{
+    color: red;
+    background-color: ghostwhite;
+}
+
+input[type="password"]{
+    color: green;
+    background-color: ghostwhite;
+}
+
+/* pseudo class */
+button:hover{
+    background-color: black;
+    color:white;
+}
+h3:hover{
+    text-decoration: overline;
+}
+
+/* pseudo class */
+button:active{
+    background-color: hotpink;
+    color: black;
+}
+ /* pseudo class */
+p:active{
+    font-weight: bold;
+    color:green;
+}
+
+/* pseudo class */
+input[type="radio"]:checked + label {
+    color: blueviolet;
+    font-weight: bold;
+}
+
+/* pseudo class */
+div:nth-of-type(2n){
+    background-color: blanchedalmond;
+}
+
+h1::first-letter{
+    color:pink;
+}
+
+p::first-line{
+    color:red;
+}
+
+p::selection{
+    background-color:limegreen;
+}
+
+/* cascade */
+h3{
+    background-color: yellow;
+}
+h3{
+    background-color: rgb(149, 238, 250);
+}

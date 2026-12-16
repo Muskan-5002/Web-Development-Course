@@ -1,0 +1,26 @@
+/* h2 {
+    display: inline;
+    background-color: aliceblue;
+}
+
+span{
+    display: block;
+    background-color: yellowgreen;
+} */
+
+span {
+    /* background-color: lime; */
+    border: 2px solid black;
+    height: 100px;  /* no change */
+    width: 200px;    /* no change */
+    padding: 50px;   /* change and set only left and right side*/
+    margin: 20px;   /* change and set only left and right side*/
+}
+
+div {
+    border: 2px solid black;
+    height: 100px;  
+    width: 200px;   
+    padding: 50px;  
+    margin: 20px; 
+}

@@ -1,0 +1,10 @@
+div {
+    height: 200px;
+    width: 200px;
+     background: rgba(238, 154, 120,0.3); /* (alpha = sirf color pe effect aayega) */
+}
+
+#opacity {
+    background: #ffa511;
+    opacity: 0.5;  /* (opacity = color aur element dono pe effect aayega) */
+}
