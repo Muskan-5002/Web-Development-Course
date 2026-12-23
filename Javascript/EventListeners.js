@@ -28,6 +28,7 @@
 
 // h3.addEventListener("click", changeColor);
 
+
 // Keyboard events are events that are triggered by the user pressing a key on the keyboard. The most common keyboard events are "keydown", "keyup", and "keypress". The "keydown" event is triggered when the user presses a key down, the "keyup" event is triggered when the user releases a key, and the "keypress" event is triggered when the user presses a key that produces a character value.  
 // let btn = document.querySelector("button");
 
@@ -39,9 +40,9 @@
 let inp = document.querySelector("input");
 
 inp.addEventListener("keydown", function (event) {
-    // console.log("Key = " + event.key);
+    console.log("Key = " + event.key);
     console.log("Code = " + event.code); // ArrowUp(U), ArrowDown(D), ArrowLeft(L), ArrowRight(R)
-    // console.log("key was pressed");
+    console.log("key was pressed");
     if (event.code === "KeyU") {
         console.log("character moves forward");
     }else if (event.code === "KeyD") {
@@ -54,6 +55,6 @@ inp.addEventListener("keydown", function (event) {
 });
 
 
-// inp.addEventListener("keyup", function() {
-//     console.log("key was released");
-// });
+inp.addEventListener("keyup", function() {
+    console.log("key was released");
+});
