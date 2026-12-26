@@ -1,13 +1,26 @@
-function hello() {
-    console.log("inside hello function");
-    console.log("hello");
+// function hello() {
+//     console.log("inside hello function");
+//     console.log("hello");
+// }
+
+// function demo(){
+//     console.log("calling hello function");
+//     hello();
+// }
+
+// console.log("calling demo function");
+// demo();
+// console.log("done, bye!")
+
+function one() {
+    return 1;
 }
 
-function demo(){
-    console.log("calling hello function");
-    hello();
+function two() {
+    return one() + one();
 }
 
-console.log("calling demo function");
-demo();
-console.log("done, bye!")
+function three() {
+    let ans = two() + one();
+    console.log(ans);
+}
