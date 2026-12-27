@@ -35,8 +35,7 @@
 //     }
 // );
 
-function savetoDb(data){
-    
+function savetoDb(data){    
     return new Promise((resolve, reject) => {
         let internetSpeed = Math.floor(Math.random() * 10) + 1;
         if(internetSpeed > 4) {
@@ -47,3 +46,18 @@ function savetoDb(data){
     });
 }
 
+savetoDb("apna college")
+.then(() => {
+    console.log("data1 saved");
+    return savetoDb("hello world");
+})
+.then(() => {
+    console.log("data2 saved");
+    return savetoDb("muskan");
+})
+.then(() => {
+    console.log("data3 saved");
+})
+.catch(() => {
+    console.log("Promise was rejected");
+});
